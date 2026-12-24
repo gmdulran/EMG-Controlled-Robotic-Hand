@@ -1,0 +1,14 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+slprj/
+
+# Editor / operating system
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local configuration and data
+local_config.m
+recordings/

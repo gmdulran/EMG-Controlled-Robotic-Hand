@@ -4,7 +4,9 @@ A small project exploring how muscle activity can be used to control a robotic h
 
 The idea is straightforward: read EMG signals from a BioRadio, process the signals in MATLAB, and use the detected muscle activity to move a set of servo motors connected to an Arduino Mega.
 
-This repository contains the MATLAB control code and the project notes. It is a working record of the implementation, not a claim that the system is a finished medical or assistive device.
+This repository contains the MATLAB control code, hardware notes, project documentation and supporting media. It is a working record of the implementation, not a claim that the system is a finished medical or assistive device.
+
+**Project presentation:** [EMG-Controlled Prosthetic Arm — Google Sites](https://sites.google.com/d/1KehD2d_0ZLRlOyyvwOIJVQK07GjlZ9WT/p/1jYbVyUa1kTpXHwiVX_NGqU9tS3GTmOGi/edit?pli=1)
 
 ## What the current version does
 
@@ -35,6 +37,22 @@ The current MATLAB program records a six-second EMG segment, processes that segm
 
 The code uses Arduino pins D2–D6 for the finger servos and D7 for the wrist servo. The Arduino connection is currently set to `COM12`; change this for your computer.
 
+## Project team
+
+The project was developed with the following team members:
+
+- H.B.D. Sasanka
+- B.M. Rathnayake
+- G.D.N.S. Silva
+- S.H. Senaratne
+- D.K.H.D. Thilakasiri
+- V.T.N.A. Amarathunga
+- D.T.S. Senanayake
+
+## Project media
+
+The `media/` directory is intended for the project demonstration video, poster and other supporting photographs. See [media/README.md](media/README.md) for the media index. The poster describes the EMG concept, BioRadio acquisition, Arduino Mega processing/control and possible future applications. The demonstration and poster files still need to be committed as binary assets.
+
 ## Repository layout
 
 ```text
@@ -52,7 +70,9 @@ EMG-Controlled-Robotic-Hand/
 │   ├── signal-processing.md
 │   └── operation-and-limitations.md
 └── media/
-    └── README.md
+    ├── README.md
+    ├── emg-controlled-prosthetic-arm-poster.pdf  (to be uploaded)
+    └── emg-hand-demonstration.mp4                (to be uploaded)
 ```
 
 ## Getting started

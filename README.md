@@ -71,8 +71,8 @@ EMG-Controlled-Robotic-Hand/
 │   └── operation-and-limitations.md
 └── media/
     ├── README.md
-    ├── emg-controlled-prosthetic-arm-poster.pdf  (to be uploaded)
-    └── emg-hand-demonstration.mp4                (to be uploaded)
+    ├── emg-controlled-prosthetic-arm-poster.pdf  
+    └── emg-hand-demonstration.mp4                
 ```
 
 ## Getting started
